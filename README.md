@@ -22,7 +22,7 @@
 ```r
 source("R-00_setup.R")
 source("R-01_load_data.R")
-source("R-02_wrangle_main.R")
-source("R-03_wrangle_cohort.R")
+source("R-02_prepare_main.R")
+source("R-03_prepare_cohort.R")
 source("R-04_derive_variables.R")
 source("R-05_checks.R")
