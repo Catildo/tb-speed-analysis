@@ -1,0 +1,19 @@
+# Dados (nunca versionar)
+data/*
+!data/.gitkeep
+*.csv
+*.xlsx
+*.rds
+*.RData
+
+# Configuração local com caminhos reais
+config/config.R
+
+# Outputs
+output/*
+!output/.gitkeep
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
